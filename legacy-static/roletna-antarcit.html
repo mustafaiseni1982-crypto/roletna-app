@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="sq">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-i18n-title="metaTitleAnth">Roletna antracit alumini</title>
+    <meta name="description" data-i18n-desc="metaDescAnth" content="" />
+    <link rel="canonical" href="https://www.roletnaalumini.com/roletna-antarcit.html" />
+    <link rel="alternate" hreflang="sq" href="https://www.roletnaalumini.com/roletna-antarcit.html" />
+    <link rel="alternate" hreflang="mk" href="https://www.roletnaalumini.com/roletna-antarcit.html" />
+    <link rel="alternate" hreflang="en" href="https://www.roletnaalumini.com/roletna-antarcit.html" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700&family=Source+Sans+3:ital,wght@0,400;0,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header scrolled">
+      <div class="container header-inner">
+        <a href="index.html" class="logo">
+          <img src="images/logo.png" alt="" width="40" height="40" />
+          <span>Roletna</span>&nbsp;Alumini
+        </a>
+        <nav class="nav-desktop" aria-label="Primary">
+          <a href="index.html#hero" data-i18n="navHome">Ballina</a>
+          <a href="index.html#products" data-i18n="navProducts">Produkte</a>
+          <a href="index.html#quote" data-i18n="navQuote">Ofertë</a>
+          <a href="index.html#contact" data-i18n="navContact">Kontakt</a>
+        </nav>
+        <div class="header-actions">
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" data-lang="sq" aria-pressed="true">SQ</button>
+            <button type="button" data-lang="mk" aria-pressed="false">MK</button>
+            <button type="button" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+          <button type="button" class="theme-toggle" aria-label="Toggle theme">◐</button>
+          <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+      <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile">
+        <a href="index.html#hero" data-i18n="navHome">Ballina</a>
+        <a href="index.html#products" data-i18n="navProducts">Produkte</a>
+        <a href="index.html#quote" data-i18n="navQuote">Ofertë</a>
+        <a href="index.html#contact" data-i18n="navContact">Kontakt</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="page-hero">
+        <div
+          class="hero-bg page-hero-img"
+          style="--hero-img: url('images/product-anthracite.png')"
+          aria-hidden="true"
+        ></div>
+        <div class="container">
+          <p class="section-label reveal" data-i18n="prodAnth">Roletna antracit</p>
+          <h1 class="section-title reveal" data-i18n="pageAnthTitle">Roletna antracit alumini</h1>
+          <p class="section-lead reveal" data-i18n="pageAnthDesc">Përshkrim</p>
+          <p class="reveal" style="max-width: 65ch; color: var(--text-muted)" data-i18n="pageAnthSeo"></p>
+          <p class="reveal" style="margin-top: 2rem">
+            <a class="btn btn-primary" href="index.html#quote" data-i18n="colorPageCta">Kthehu te oferta</a>
+            <a class="btn btn-whatsapp" href="#" data-wa-prefill style="margin-left: 0.75rem" data-i18n="ctaWhatsApp"
+              >WhatsApp</a
+            >
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-bottom" style="border: none; padding-top: 0">
+        <span>© <span id="y"></span> Roletna Alumini</span>
+        <a href="index.html" data-i18n="navHome">Ballina</a>
+      </div>
+    </footer>
+    <script>
+      document.getElementById("y").textContent = new Date().getFullYear();
+    </script>
+    <script src="js/config.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
