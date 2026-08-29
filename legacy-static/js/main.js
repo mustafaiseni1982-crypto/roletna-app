@@ -75,7 +75,8 @@
     });
     document.querySelectorAll("[data-i18n-html]").forEach((el) => {
       const key = el.getAttribute("data-i18n-html");
-      el.innerHTML = t(code, key);
+      // Prefer textContent to avoid XSS from injected translation packs.
+      el.textContent = t(code, key);
     });
     const title = document.querySelector("title[data-i18n-title]");
     if (title) {

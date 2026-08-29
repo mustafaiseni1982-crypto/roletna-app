@@ -1,7 +1,8 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   images: {
-    formats: ["image/avif", "image/webp"],
+    // Avoid AVIF decode path (libheif) until on a patched Next.js line (15.5.24+).
+    formats: ["image/webp"],
   },
 };
 
